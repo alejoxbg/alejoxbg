@@ -14,7 +14,7 @@
 
 ### **TL;DR**
 
-**IT Platform & Security Engineer @ Robot.com** (formerly Kiwibot) · **Co-founder & CTO @ Nutstore** · Mechatronics engineer · Based in Colombia 🇨🇴
+**IT Platform & Security Engineer @ Robot.com** (formerly Kiwibot) · **Co-founder & CTO @ Nutstore** · Mechatronics engineer · Based in Medellín, Colombia 🇨🇴 · Soon in Japan 🇯🇵
 
 I've spent five years with delivery robots. First I rescued them, then I built the maps they follow, and now I run the cloud and the security behind them.
 
